@@ -1,0 +1,44 @@
+/* Generated using AppDeploy UI skill */
+.goals-backdrop{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:#59443f55;backdrop-filter:blur(4px);animation:goalsFade .18s ease}
+.goals-window{width:min(620px,100%);max-height:min(90vh,760px);overflow:auto;padding:25px 28px 20px;border:1px solid #ecdcd1;border-radius:25px;background:#fffcf8;box-shadow:0 24px 70px #4d302b35;animation:goalsRise .24s ease}
+.goals-head{display:flex;align-items:center;gap:13px}
+.goals-heading-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:15px;background:#f3e5db;color:#a87970}
+.goals-title span{font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a78378}
+.goals-title h2{margin:3px 0 0;font-size:22px;color:#594743}
+.goals-close{margin-left:auto;border:0;background:transparent;color:#927d73;padding:8px;border-radius:50%}
+.goals-close:hover{background:#f5ece5}
+.goals-intro{margin:14px 0 17px;color:#99857c;font-size:12px;line-height:1.6}
+.goals-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:5px;border-radius:15px;background:#f5ede6}
+.goals-tabs button{display:flex;justify-content:center;align-items:center;gap:6px;border:0;border-radius:11px;background:transparent;padding:10px 6px;color:#9b857b;font-size:11px;font-weight:700}
+.goals-tabs button.selected{background:#fffdfa;color:#b77d81;box-shadow:0 3px 10px #6d4a3410}
+.goals-progress{margin:18px 0 15px}
+.goals-progress-text{display:flex;justify-content:space-between;color:#88756d;font-size:10px;margin-bottom:7px}
+.goals-progress-text strong{font-size:11px;color:#68554e}
+.goals-progress-bar{height:7px;background:#f1e7df;border-radius:10px;overflow:hidden}
+.goals-progress-bar span{display:block;height:100%;border-radius:10px;background:var(--accent,#e9a7ad);transition:width .3s}
+.goals-list{display:flex;flex-direction:column;gap:8px;min-height:100px;max-height:38vh;overflow-y:auto}
+.goal-item{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid #eee4dc;border-radius:13px;background:#fff}
+.goal-check,.goal-delete{display:grid;place-items:center;flex-shrink:0;border:0;background:transparent;color:#b78586;padding:4px}
+.goal-item span{flex:1;min-width:0;color:#6e5951;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.goal-item.done{background:#f8f1eb;border-color:#e9dbd0}
+.goal-item.done span{color:#a18e83;text-decoration:line-through}
+.goal-item.done .goal-check{background:#ead8ce;border-radius:50%}
+.goal-delete{color:#b19a8e}
+.goals-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;color:#a18d82}
+.goals-empty span{font-size:28px;margin-bottom:7px}
+.goals-empty strong{font-size:12px;color:#745e55}
+.goals-empty p{font-size:10px;margin:5px 0}
+.goals-add{display:flex;gap:8px;margin-top:15px}
+.goals-add input{flex:1;min-width:0;border:1px solid #eadbd1;border-radius:11px;padding:11px 12px;background:white;color:#6b5750;font-size:12px;outline-color:#e9a7ad}
+.goals-add button{display:flex;align-items:center;gap:5px;border:0;border-radius:11px;padding:10px 14px;background:var(--accent,#e9a7ad);color:white;font-size:11px;font-weight:700}
+.goals-footnote{margin:13px 0 0;text-align:center;color:#b09b90;font-size:9px}
+@keyframes goalsFade{from{opacity:0}to{opacity:1}}
+@keyframes goalsRise{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:480px){.goals-window{padding:20px 17px 17px;border-radius:21px}.goals-title h2{font-size:20px}.goals-tabs button{font-size:10px}.goals-add button{padding:10px}}
+/* Full-screen windows: match the main Little Wins dashboard */
+.goals-backdrop{padding:0;align-items:stretch;justify-content:stretch}
+.goals-window{width:100vw;height:100dvh;max-height:none;max-width:none;border-radius:0;border:0;padding:clamp(20px,3vw,42px);display:flex;flex-direction:column}
+.goals-list{flex:1;min-height:120px;max-height:none}
+.goals-intro{font-size:clamp(12px,1.1vw,14px)}
+@media(max-width:480px){.goals-window{padding:18px 15px;border-radius:0}.goals-list{min-height:100px}}
+

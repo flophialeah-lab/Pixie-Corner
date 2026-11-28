@@ -1,0 +1,54 @@
+/* Generated using AppDeploy UI skill */
+.tasks-backdrop{position:fixed;inset:0;z-index:51;display:flex;align-items:center;justify-content:center;padding:18px;background:#59443f55;backdrop-filter:blur(4px);animation:tasksFade .18s ease}
+.tasks-window{width:min(640px,100%);max-height:min(92vh,790px);overflow:auto;padding:25px 27px 20px;border:1px solid #ecdcd1;border-radius:25px;background:#fffcf8;box-shadow:0 24px 70px #4d302b35;animation:tasksRise .24s ease}
+.tasks-head{display:flex;align-items:center;gap:13px}
+.tasks-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:15px;background:#f3e5db;color:#a87970}
+.tasks-title span{font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a78378}
+.tasks-title h2{margin:3px 0 0;font-size:21px;color:#594743}
+.tasks-close{margin-left:auto;border:0;background:transparent;color:#927d73;padding:8px;border-radius:50%}
+.tasks-close:hover{background:#f5ece5}
+.tasks-date{margin-top:15px;color:#b18078;font-size:11px;font-weight:700}
+.tasks-intro{margin:8px 0 15px;color:#99857c;font-size:12px;line-height:1.6}
+.chime-reward-card{display:flex;align-items:center;gap:13px;padding:15px 17px;border-radius:17px;background:linear-gradient(120deg,#f5e6db,#f8eee4);border:1px solid #edddd1}
+.chime-emoji{font-size:35px;filter:drop-shadow(0 3px 4px #b88b7840)}
+.chime-info{display:flex;flex-direction:column;gap:2px}
+.chime-info span,.chime-total span{font-size:9px;letter-spacing:1px;color:#a47f71;font-weight:700}
+.chime-info strong{font-size:26px;color:#775c52;line-height:1.1}
+.chime-info small{font-size:10px;color:#a18a7e}
+.chime-total{margin-left:auto;display:flex;flex-direction:column;gap:5px;align-items:flex-end;border-left:1px solid #e6d5c8;padding-left:14px}
+.chime-total b{font-size:14px;color:#8a6a5d}
+.tasks-progress{margin:17px 0 13px}
+.tasks-progress-label{display:flex;justify-content:space-between;color:#88756d;font-size:10px;margin-bottom:7px}
+.tasks-progress-label strong{font-size:11px;color:#68554e}
+.tasks-bar{height:7px;background:#f1e7df;border-radius:10px;overflow:hidden}
+.tasks-bar i{display:block;height:100%;border-radius:10px;background:var(--accent,#e9a7ad);transition:width .3s}
+.daily-task-list{display:flex;flex-direction:column;gap:8px;min-height:90px;max-height:34vh;overflow:auto}
+.daily-task{display:flex;align-items:center;gap:9px;padding:11px 12px;border:1px solid #eee4dc;border-radius:13px;background:#fff;transition:background .2s,border-color .2s}
+.task-check,.task-delete{display:grid;place-items:center;flex-shrink:0;border:0;background:transparent;color:#b78586;padding:4px}
+.daily-task>span:nth-child(2){flex:1;min-width:0;color:#6e5951;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.daily-task.task-completed{background:#f8f1eb;border-color:#e9dbd0}
+.daily-task.task-completed>span:nth-child(2){color:#a18e83;text-decoration:line-through}
+.daily-task.task-completed .task-check{background:#ead8ce;border-radius:50%}
+.task-earned{font-size:11px!important;color:#b18078!important;font-weight:700;text-decoration:none!important;white-space:nowrap}
+.task-earned.pop{animation:chimePop .7s ease}
+.task-delete{color:#b19a8e}
+.tasks-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;color:#a18d82}
+.tasks-empty span{font-size:28px;margin-bottom:7px}
+.tasks-empty strong{font-size:12px;color:#745e55}
+.tasks-empty p{font-size:10px;margin:5px 0}
+.tasks-add{display:flex;gap:8px;margin-top:14px}
+.tasks-add input{flex:1;min-width:0;border:1px solid #eadbd1;border-radius:11px;padding:11px 12px;background:white;color:#6b5750;font-size:12px;outline-color:#e9a7ad}
+.tasks-add button{display:flex;align-items:center;gap:5px;border:0;border-radius:11px;padding:10px 14px;background:var(--accent,#e9a7ad);color:white;font-size:11px;font-weight:700}
+.tasks-complete-banner{margin-top:13px;padding:12px;border-radius:12px;background:#f5e8dc;color:#98766b;text-align:center;font-size:11px;font-weight:700;animation:tasksRise .3s ease}
+.tasks-foot{margin:13px 0 0;text-align:center;color:#b09b90;font-size:9px}
+@keyframes tasksFade{from{opacity:0}to{opacity:1}}
+@keyframes tasksRise{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes chimePop{0%{transform:scale(.8);opacity:.5}45%{transform:scale(1.25);opacity:1}100%{transform:scale(1)}}
+@media(max-width:480px){.tasks-window{padding:20px 16px 17px;border-radius:21px}.tasks-title h2{font-size:19px}.tasks-add button{padding:10px}.chime-total{padding-left:9px}}
+/* Full-screen windows: match the main Little Wins dashboard */
+.tasks-backdrop{padding:0;align-items:stretch;justify-content:stretch}
+.tasks-window{width:100vw;height:100dvh;max-height:none;max-width:none;border-radius:0;border:0;padding:clamp(20px,3vw,42px);display:flex;flex-direction:column}
+.daily-task-list{flex:1;min-height:120px;max-height:none}
+.tasks-intro{font-size:clamp(12px,1.1vw,14px)}
+@media(max-width:480px){.tasks-window{padding:18px 15px;border-radius:0}.daily-task-list{min-height:100px}}
+
